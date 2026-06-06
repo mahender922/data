@@ -1,0 +1,36 @@
+[
+    {
+        "id":"1001",
+        "name":"iphone",
+        "price":"245000",
+        "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyR0vHzeGa1Fui5McqmDyHnwWlP8Yy8yAtgg&s"
+    },
+
+    {
+        "id":"1002",
+        "name":"oppo",
+        "price":"50000",
+        "img":"https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCS9vlbp-NcYoTls9iKYhyKu_SuRSv9o3zGSdfvkkUd81PPwNP"
+    },
+
+    {
+        "id":"1003",
+        "name":"sumsug",
+        "price":"265000",
+        "img":"https://images.samsung.com/is/image/samsung/assets/latin_en/2401/smartphones/galaxy-s24-ultra/specs/163x346_Titanium-Gray_Galaxy_S24_Ultra.jpg?$163_346_PNG$"
+    },
+
+    {
+        "id":"1004",
+        "name":"vivo",
+        "price":"45000",
+        "img":"https://images.priceoye.pk/vivo-v70-pakistan-priceoye-kykq1-500x500.webp"
+    },
+    {
+        "id":"1004",
+        "name":"vivo",
+        "price":"45000",
+        "img":""
+    }
+
+]

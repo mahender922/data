@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        H1{
+            font-size: small;
+        }
+        BODY{   
+            text-align: center;
+            font-size: medium;
+
+        }
+    </style>
+</head>
+<body>
+    <div><h1> REGESTRATION FORM</h1>
+    <input type="email" id="email" placeholder="email" "><br><br>
+    <input type="password" id="password" placeholder="password" >
+    <h4 id="output"></h4>
+    <button onclick="regester()">regester</button>
+    </div>
+    <script>
+        function regester(){
+            let email=document.getElementById("email").value
+            let password=document.getElementById("password").value
+            let user={
+                email:email,
+                password:password
+            }
+            localStorage.setItem("user",JSON.stringify(user));
+
+            alert("regestration form")
+            window.location.href="form .html"
+        }
+//    function mr(){
+//     let name=document.getEementById("name").value
+//     localStorage.setItem("name",name)
+//     document.getElementById("output").innerText=name
+//    }
+//    function ab(){
+//       localStorage.removeItem("name")
+//       document.getElementById("output").innerText="deleted"
+//     }
+        // localStorage.setItem("username","ali")
+        // let user=localStorage.getItem("username")
+        // console.log(user)
+          
+    </script>
+</body>
+</html>
